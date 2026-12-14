@@ -1,3 +1,4 @@
+//Product class to represent product information
 export class Product {
   id: number;
   title: string;
@@ -6,6 +7,7 @@ export class Product {
   price: number;
   discountPercentage: number;
 
+  // Constructor initializes the product properties
   constructor(
     id: number,
     title: string,
@@ -22,10 +24,12 @@ export class Product {
     this.discountPercentage = discountPercentage;
   }
 
+  // Returns product title, price, and category
   displayDetails(): string {
     return `title is ${this.title} and price is ${this.price} and category is ${this.category}  `;
   }
 
+  // Calculates and returns the product price after applying the discount
   getPriceWithDiscount(): string {
     const discount = (this.price * this.discountPercentage) / 100;
     const discountedPrice = this.price - discount;
