@@ -5,9 +5,9 @@ export async function getProduct() {
     if (!response.ok) {
       throw new Error("Something went wrong while fetching api");
     }
-    const data=await response.json();
-    console.log(data.products);
-   return data.products;
+    const data = await response.json();
+    // console.log(data.products);
+    return data.products;
   } catch (error) {
     if (error instanceof Error) {
       console.log("Error: ", error.message);
@@ -18,7 +18,6 @@ export async function getProduct() {
 }
 
 getProduct();
-
 
 // const url='https://dummyjson.com/products?limit=3'
 // fetch(url).then(response=>{
@@ -33,4 +32,3 @@ getProduct();
 // .catch(error=>{
 //     console.error("Error: ", error.message)
 // })
-
